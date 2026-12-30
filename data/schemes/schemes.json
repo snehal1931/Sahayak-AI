@@ -1,0 +1,62 @@
+[
+  {
+    "scheme_id": "MAHA001",
+    "name": "Government of India Post-Matric Scholarship",
+    "department": "Social Justice and Special Assistance Department",
+    "state": "Maharashtra",
+    "description": "Post-matric scholarship listed on the MahaDBT portal.",
+    "beneficiary_categories": ["students"],
+    "benefits": null,
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "last_verified": "2026-12-30",
+    "verification_status": "catalogue_verified"
+  },
+  {
+    "scheme_id": "MAHA002",
+    "name": "Post-Matric Tuition Fee and Examination Fee (Freeship)",
+    "department": "Social Justice and Special Assistance Department",
+    "state": "Maharashtra",
+    "description": "Tuition fee and examination fee assistance scheme listed on MahaDBT.",
+    "beneficiary_categories": ["students"],
+    "benefits": null,
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "last_verified": "2026-12-30",
+    "verification_status": "catalogue_verified"
+  },
+  {
+    "scheme_id": "MAHA003",
+    "name": "Post Matric Scholarship Scheme (Government of India)",
+    "department": "Tribal Development Department",
+    "state": "Maharashtra",
+    "description": "Post-matric scholarship listed under the Tribal Development Department.",
+    "beneficiary_categories": ["students"],
+    "benefits": null,
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "last_verified": "2026-12-30",
+    "verification_status": "catalogue_verified"
+  },
+  {
+    "scheme_id": "MAHA004",
+    "name": "Eklavya Scholarship",
+    "department": "Directorate of Higher Education",
+    "state": "Maharashtra",
+    "description": "Scholarship listed on the MahaDBT portal.",
+    "beneficiary_categories": ["students"],
+    "benefits": null,
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "last_verified": "2026-12-30",
+    "verification_status": "catalogue_verified"
+  },
+  {
+    "scheme_id": "MAHA005",
+    "name": "Post-Matric Scholarship for Persons with Disability",
+    "department": "Social Justice and Special Assistance Department",
+    "state": "Maharashtra",
+    "description": "Post-matric scholarship listed on the MahaDBT portal.",
+    "beneficiary_categories": ["students", "persons_with_disabilities"],
+    "benefits": null,
+    "official_url": "https://mahadbt.maharashtra.gov.in/",
+    "last_verified": "2026-12-30",
+    "verification_status": "needs_scheme_level_verification"
+  }
+]

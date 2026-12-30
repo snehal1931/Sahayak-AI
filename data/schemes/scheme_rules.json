@@ -1,0 +1,18 @@
+[
+  {
+    "scheme_id": "DEMO001",
+    "verification_status": "illustrative",
+    "rules": {
+      "age": {
+        "min": 18,
+        "max": 25
+      },
+      "income": {
+        "max": 250000
+      },
+      "state": {
+        "in": ["Maharashtra"]
+      }
+    }
+  }
+]
