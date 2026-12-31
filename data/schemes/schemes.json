@@ -5,11 +5,17 @@
     "department": "Social Justice and Special Assistance Department",
     "state": "Maharashtra",
     "description": "Post-matric scholarship listed on the MahaDBT portal.",
-    "beneficiary_categories": ["students"],
+    "beneficiary_categories": [
+      "students"
+    ],
     "benefits": null,
     "official_url": "https://mahadbt.maharashtra.gov.in/",
-    "last_verified": "2026-12-30",
-    "verification_status": "catalogue_verified"
+    "last_verified": null,
+    "verification_status": "needs_scheme_level_verification",
+    "source_url": "https://mahadbt.maharashtra.gov.in/",
+    "source_type": "official_portal_listing",
+    "academic_year": null,
+    "reviewed_by": null
   },
   {
     "scheme_id": "MAHA002",
@@ -17,11 +23,17 @@
     "department": "Social Justice and Special Assistance Department",
     "state": "Maharashtra",
     "description": "Tuition fee and examination fee assistance scheme listed on MahaDBT.",
-    "beneficiary_categories": ["students"],
+    "beneficiary_categories": [
+      "students"
+    ],
     "benefits": null,
     "official_url": "https://mahadbt.maharashtra.gov.in/",
-    "last_verified": "2026-12-30",
-    "verification_status": "catalogue_verified"
+    "last_verified": null,
+    "verification_status": "needs_scheme_level_verification",
+    "source_url": "https://mahadbt.maharashtra.gov.in/",
+    "source_type": "official_portal_listing",
+    "academic_year": null,
+    "reviewed_by": null
   },
   {
     "scheme_id": "MAHA003",
@@ -29,11 +41,17 @@
     "department": "Tribal Development Department",
     "state": "Maharashtra",
     "description": "Post-matric scholarship listed under the Tribal Development Department.",
-    "beneficiary_categories": ["students"],
+    "beneficiary_categories": [
+      "students"
+    ],
     "benefits": null,
     "official_url": "https://mahadbt.maharashtra.gov.in/",
-    "last_verified": "2026-12-30",
-    "verification_status": "catalogue_verified"
+    "last_verified": null,
+    "verification_status": "needs_scheme_level_verification",
+    "source_url": "https://mahadbt.maharashtra.gov.in/",
+    "source_type": "official_portal_listing",
+    "academic_year": null,
+    "reviewed_by": null
   },
   {
     "scheme_id": "MAHA004",
@@ -41,11 +59,17 @@
     "department": "Directorate of Higher Education",
     "state": "Maharashtra",
     "description": "Scholarship listed on the MahaDBT portal.",
-    "beneficiary_categories": ["students"],
+    "beneficiary_categories": [
+      "students"
+    ],
     "benefits": null,
     "official_url": "https://mahadbt.maharashtra.gov.in/",
-    "last_verified": "2026-12-30",
-    "verification_status": "catalogue_verified"
+    "last_verified": null,
+    "verification_status": "needs_scheme_level_verification",
+    "source_url": "https://mahadbt.maharashtra.gov.in/",
+    "source_type": "official_portal_listing",
+    "academic_year": null,
+    "reviewed_by": null
   },
   {
     "scheme_id": "MAHA005",
@@ -53,10 +77,17 @@
     "department": "Social Justice and Special Assistance Department",
     "state": "Maharashtra",
     "description": "Post-matric scholarship listed on the MahaDBT portal.",
-    "beneficiary_categories": ["students", "persons_with_disabilities"],
+    "beneficiary_categories": [
+      "students",
+      "persons_with_disabilities"
+    ],
     "benefits": null,
     "official_url": "https://mahadbt.maharashtra.gov.in/",
-    "last_verified": "2026-12-30",
-    "verification_status": "needs_scheme_level_verification"
+    "last_verified": null,
+    "verification_status": "needs_scheme_level_verification",
+    "source_url": "https://mahadbt.maharashtra.gov.in/",
+    "source_type": "official_portal_listing",
+    "academic_year": null,
+    "reviewed_by": null
   }
 ]
