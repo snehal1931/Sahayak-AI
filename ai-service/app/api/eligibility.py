@@ -1,7 +1,10 @@
-from fastapi import APIRouter
+import json
+from pathlib import Path
+
+from fastapi import APIRouter, HTTPException
 
 from app.schemas.eligibility import (
-    EligibilityRequest,
+    BeneficiaryRequest,
     EligibilityResponse
 )
 
@@ -13,13 +16,45 @@ router = APIRouter(
     tags=["Eligibility Engine"]
 )
 
+DATA_FILE = (
+    Path(__file__).resolve().parents[3]
+    / "data"
+    / "schemes"
+    / "scheme_rules.json"
+)
+
+
+def load_scheme_rules():
+    with open(DATA_FILE, "r", encoding="utf-8") as file:
+        return json.load(file)
+
 
 @router.post("/check", response_model=EligibilityResponse)
-def check_user_eligibility(request: EligibilityRequest):
+def check_user_eligibility(request: BeneficiaryRequest):
+
+    all_schemes = load_scheme_rules()
+
+    selected_scheme = next(
+        (
+            scheme for scheme in all_schemes
+            if scheme["scheme_id"] == request.scheme_id
+        ),
+        None
+    )
+
+    if selected_scheme is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Scheme rules not found"
+        )
 
     result = check_eligibility(
         request.user,
-        request.scheme_rules
+        selected_scheme["rules"]
     )
 
-    return result
+    return {
+        **result,
+        "scheme_id": request.scheme_id,
+        "verification_status": selected_scheme["verification_status"]
+}
