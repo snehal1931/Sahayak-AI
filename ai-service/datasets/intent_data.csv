@@ -1,0 +1,81 @@
+text,intent
+Mala scholarship pahije,find_scholarship
+I need a scholarship,find_scholarship
+मुझे स्कॉलरशिप चाहिए,find_scholarship
+मला शिष्यवृत्ती हवी आहे,find_scholarship
+Tell me about student scholarships,find_scholarship
+विद्यार्थ्यांसाठी शिष्यवृत्ती सांगा,find_scholarship
+Scholarship for college students,find_scholarship
+मला शिक्षणासाठी आर्थिक मदत हवी,find_scholarship
+कॉलेजसाठी scholarship मिळेल का,find_scholarship
+How can I get a scholarship,find_scholarship
+मुझे पढ़ाई के लिए छात्रवृत्ति चाहिए,find_scholarship
+विद्यार्थी शिष्यवृत्ती योजना दाखवा,find_scholarship
+Are there scholarships for girls,find_scholarship
+मुलींसाठी शिष्यवृत्ती आहे का,find_scholarship
+शिक्षणासाठी सरकारी मदत सांगा,find_scholarship
+Mala student scholarship sang,find_scholarship
+मुझे कॉलेज स्कॉलरशिप बताओ,find_scholarship
+Find scholarships for higher education,find_scholarship
+शिष्यवृत्ती अर्ज कसा करायचा,find_scholarship
+Scholarship schemes in Maharashtra,find_scholarship
+Mala government schemes sang,find_scheme
+Show me government schemes,find_scheme
+मुझे सरकारी योजनाएं बताओ,find_scheme
+सरकारी योजना कोणत्या आहेत,find_scheme
+What schemes are available in Maharashtra,find_scheme
+महाराष्ट्रातील योजना दाखवा,find_scheme
+Government benefits for families,find_scheme
+महाराष्ट्र सरकारच्या योजना सांगा,find_scheme
+सरकारच्या मदतीच्या योजना कोणत्या आहेत,find_scheme
+Find welfare schemes,find_scheme
+मुझे सरकारी सहायता योजनाएं बताओ,find_scheme
+शेतकऱ्यांसाठी योजना सांगा,find_scheme
+महिलांसाठी सरकारी योजना,find_scheme
+Senior citizen government schemes,find_scheme
+अपंग व्यक्तींसाठी योजना,find_scheme
+Mala yojana mahiti pahije,find_scheme
+मुझे महाराष्ट्र की योजनाएं चाहिए,find_scheme
+List available welfare schemes,find_scheme
+सरकारी लाभ कसे मिळतील,find_scheme
+Show schemes for students,find_scheme
+Am I eligible for this scheme,check_eligibility
+Check my eligibility,check_eligibility
+क्या मैं इस योजना के लिए पात्र हूं,check_eligibility
+मी या योजनेसाठी पात्र आहे का,check_eligibility
+Tell me whether I qualify,check_eligibility
+माझी पात्रता तपासा,check_eligibility
+Can I apply for this scheme,check_eligibility
+मी अर्ज करू शकतो का,check_eligibility
+क्या मुझे इस योजना का लाभ मिलेगा,check_eligibility
+माझे वय पात्रतेसाठी योग्य आहे का,check_eligibility
+Check if I qualify for scholarship,check_eligibility
+मी या योजनेसाठी eligible आहे का,check_eligibility
+Who can apply for this scheme,check_eligibility
+या योजनेसाठी कोण पात्र आहे,check_eligibility
+क्या मैं छात्रवृत्ति के लिए योग्य हूं,check_eligibility
+Mala eligibility check karaychi aahe,check_eligibility
+माझ्या उत्पन्नानुसार पात्रता तपासा,check_eligibility
+Does my income meet the criteria,check_eligibility
+मुझे बताओ मैं पात्र हूं या नहीं,check_eligibility
+Am I eligible for government benefits,check_eligibility
+Which documents are required,document_requirements
+What documents do I need,document_requirements
+कौन से दस्तावेज लगेंगे,document_requirements
+कोणती कागदपत्रे लागतील,document_requirements
+मला कोणते documents लागतील,document_requirements
+आवश्यक कागदपत्रे सांगा,document_requirements
+List required documents for application,document_requirements
+अर्जासाठी कोणती कागदपत्रे हवीत,document_requirements
+इस योजना के लिए कौन से कागजात चाहिए,document_requirements
+मला कागदपत्रांची यादी द्या,document_requirements
+Do I need an income certificate,document_requirements
+उत्पन्नाचा दाखला लागेल का,document_requirements
+जात प्रमाणपत्र आवश्यक आहे का,document_requirements
+Which certificates should I submit,document_requirements
+आधार कार्ड लागेल का,document_requirements
+Mala documents chi list pahije,document_requirements
+कौन से प्रमाण पत्र जमा करने होंगे,document_requirements
+Tell me the application document checklist,document_requirements
+कागदपत्रे कुठली जमा करायची,document_requirements
+What certificates are needed for scholarship,document_requirements
