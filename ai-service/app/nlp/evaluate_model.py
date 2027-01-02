@@ -47,7 +47,7 @@ model = Pipeline([
     ),
     (
         "classifier",
-        LogisticRegression(max_iter=1000)
+        LogisticRegression(max_iter=1000,class_weight="balanced")
     )
 ])
 
